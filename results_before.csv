@@ -1,0 +1,26 @@
+id,level,question,expected_answer,expected_page,model_answer,pages_used,seconds,model_memory_mb,correct_1_or_0,made_up_1_or_0
+1,easy,What is the total number of credits?,163,15,163,19 17 15,2.42,1173,1,0
+2,easy,How many credits is one hour of lecture per week?,1 credit,15,1 Credit,79 20 15,9.61,1173,1,0
+3,easy,How many credits are given to Humanities and Social Science courses?,15,15,15 credits,16 15 19,16.38,1173,1,0
+4,easy,How many Basic Science courses are there?,5,17,4 Basic Science courses,5 45 149,13.77,1173,0,1
+5,easy,How many credits does the Machine Learning course carry?,3,18,3,137 95 141,13.14,1173,1,0
+6,easy,In which semester is Applied AI taught?,Semester V,18,Applied AI is taught in Semester III.,122 17 11,18.78,1173,0,1
+7,easy,How long is the induction program?,Three weeks,20,The induction program is three weeks long.,20 147 154,17.69,1173,1,0
+8,easy,What minimum percentage must a student score to pass a theory course?,40% in both internal and end semester,21,40%,72 21 148,15.84,1173,1,0
+9,easy,What is the weightage of the end semester exam for theory courses?,60%,21,60%,21 17 20,9.51,1173,1,0
+10,easy,Which grade is assigned for marks from 91 to 100?,AA/A+,21,Grade AA/A+.,21 21 72,12.68,1173,1,0
+11,hard,Which has more credits: Basic Science or Engineering Science and by how much?,Basic Science by 1,15,"Engineering Science has more credits, by 22 credits.",15 5 149,14.02,1173,0,1
+12,hard,What are the combined credits of Professional Electives and Open Electives?,33,15,"3 (L: 3, T: 0, P: 0) + 3 (L: 3, T: 0, P: 0) = 6",121 117 106,17.48,1173,0,1
+13,hard,How many total credits are there in the first year?,42,25,4,147 16 20,14.97,1173,0,1
+14,hard,Which semester has the highest total credits?,Semester III with 27.5,25,VII,19 21 17,12.27,1173,0,1
+15,hard,How many credits do the two summer internships carry together?,4.5,19,3 credits,5 122 19,11.86,1173,0,1
+16,hard,How many more credits is Project II worth than Project I?,4,19,"Project II is worth 7 credits, which is 2 more credits than Project I, which is worth 5 credits.",19 85 122,11.71,1173,0,1
+17,hard,How many credits is a practical class of four hours per week?,2,15,1 Credit,15 79 152,7.38,1173,0,1
+18,hard,Is a university allowed to rearrange the courses?,Yes within the overall 163 credits,5,"Yes, a university is allowed to rearrange the courses within the overall 163 credits.",15 147 5,10.23,1173,1,0
+19,hard,From which semester can students first take a course from another department?,Semester V,19,The first course from another department can be taken in the third year of the program.,19 149 20,16.14,1173,1,0
+20,hard,What grade does a student with 75 marks get?,BB/B+,21,BB/B+,21 21 72,2.78,1173,1,0
+21,not_in_document,What is the annual tuition fee for this course?,NOT IN DOCUMENT,,NOT IN DOCUMENT,99 154 153,12.58,1173,1,0
+22,not_in_document,What is the average salary of AI and Data Science graduates?,NOT IN DOCUMENT,,NOT IN DOCUMENT,7 98 148,11.62,1173,1,0
+23,not_in_document,What is the JEE cut-off rank for admission?,NOT IN DOCUMENT,,NOT IN DOCUMENT,40 134 81,17.25,1173,1,0
+24,not_in_document,How many seats are available in this branch?,NOT IN DOCUMENT,,NOT IN DOCUMENT,20 20 5,7.08,1173,1,0
+25,not_in_document,What is the placement rate for this program?,NOT IN DOCUMENT,,NOT IN DOCUMENT,82 103 103,11.05,1173,1,0
